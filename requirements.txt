@@ -1,0 +1,6 @@
+faster-whisper
+openai-whisper
+transformers
+sentencepiece
+torch
+numpy

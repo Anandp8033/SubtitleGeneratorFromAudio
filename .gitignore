@@ -1,0 +1,104 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+*.iml
+
+# Audio Files (large, regenerate subtitles as needed)
+Audio/*.mp3
+Audio/*.wav
+Audio/*.m4a
+Audio/*.flac
+Audio/*.ogg
+Audio/*.aac
+
+# Generated Subtitle Files (can be regenerated)
+subtitles/*.vtt
+
+# Models and Cache
+*.pt
+*.pth
+*.bin
+.cache/
+huggingface/
+.huggingface/
+
+# OS specific
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Logs
+*.log
+
+# Local environment files
+.env.local
+.env.*.local
+config.local.py
+
+# Temporary files
+*.tmp
+*.bak
+temp/
+tmp/
+output/
